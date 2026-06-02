@@ -1,0 +1,3 @@
+image:
+  repository: local-registry.argo.svc.cluster.local:5000/test
+  tag: v1
